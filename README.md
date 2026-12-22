@@ -1,8 +1,10 @@
-# Bodapi Shopee API
+# Shopee Data API & Custom Data Collection | Bodapi
 
-面向跨境电商、市场研究和数据产品团队的 Shopee API 定制服务。通过 **Bodapi 定制接口**咨询不同地区的商品详情、店铺列表、商品分类等数据接口，也可添加微信联系定制开发。
+**Need Shopee product, shop, or category data for your business?** Bodapi helps ecommerce teams, market researchers, and data platforms access regional Shopee data through API solutions and custom data collection projects. Discuss product details, shop discovery, category data, regional coverage, and integrations for markets such as Vietnam and Brazil.
 
-**联系 / Contact:** WeChat `blackeyes0909` · 也可通过本仓库 [Issues](https://github.com/flybod/shopee-api/issues) 留言。
+**Request a solution:** [Contact Bodapi](https://bodapi.com/contact) · [Open a GitHub Issue](https://github.com/flybod/shopee-api/issues) · WeChat: `blackeyes0909`
+
+> This repository introduces Bodapi's Shopee data API and custom development services. It is not a public API specification. Availability, supported fields, access methods, and delivery options are confirmed per project.
 
 [中文](#中文) · [English](#english)
 
