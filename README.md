@@ -35,6 +35,10 @@
 - **微信：`blackeyes0909`**——添加微信沟通越南 Shopee 数据采集、巴西 Shopee 数据采集或其他地区的定制开发需求。
 - **GitHub：**在 [Issues](https://github.com/flybod/shopee-api/issues) 留言，描述目标站点、数据类型和集成场景。
 
+### Shopee API 案例
+
+查看[中英文业务案例索引](cases/README.md)，了解不同市场的商品、店铺与分类数据应用场景。
+
 ### 相关搜索主题
 
 Shopee 越南站数据采集、越南 Shopee 商品详情 API、越南 Shopee 店铺列表、Shopee 越南分类数据、Shopee 巴西站数据采集、巴西 Shopee 商品数据 API、巴西 Shopee 店铺列表、Shopee 各地区数据接口、Shopee API 定制开发、Bodapi Shopee API。
@@ -69,6 +73,10 @@ This repository describes service capabilities; it is not a public, callable API
 - **Bodapi custom API:** use the [official Bodapi contact page](https://bodapi.com/contact) to submit your target Shopee region, data types, and development requirements.
 - **WeChat:** add `blackeyes0909` to discuss Shopee Vietnam data collection, Shopee Brazil data collection, or custom development for other regions.
 - **GitHub:** open an [Issue](https://github.com/flybod/shopee-api/issues) with your target site, data needs, and integration use case.
+
+### Shopee API use cases
+
+Browse the [bilingual case index](cases/README.md) for examples involving product, shop, and category data across markets.
 
 ### Search topics
 
